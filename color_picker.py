@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 hight = 480
 width = 640
-cap = cv2.VideoCapture("http://10.239.74.109:8080/video")  #0,32,145,255,51,255
+cap = cv2.VideoCapture(0)  #0,32,145,255,51,255
 cap.set(3, width)
 cap.set(4, hight)
 def empty(a):
